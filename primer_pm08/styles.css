@@ -1,0 +1,130 @@
+/* 1. ГЛАВНЫЕ НАСТРОЙКИ СТРАНИЦЫ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff5f7; /* Нежно-розовый фон страницы */
+    margin: 0;
+    padding: 20px;
+    display: flex;           /* Включаем гибкую разметку */
+    flex-direction: column;  /* Элементы (заголовок, форма) идут друг под другом */
+    align-items: center;     /* ЦЕНТРИРОВАНИЕ ПО ГОРИЗОНТАЛИ */
+    justify-content: center; /* Центрирование по вертикали */
+    min-height: 100vh;       /* Растягиваем на всю высоту экрана */
+    box-sizing: border-box;
+}
+
+/* 2. НАВИГАЦИЯ И ШАПКА */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 400px; /* Чтобы кнопки меню не были слишком широкими */
+    margin-bottom: 20px;
+}
+
+nav a {
+    background-color: #ffc1d1; /* Цвет кнопок меню (из твоего кода) */
+    padding: 10px;
+    color: #444;
+    text-decoration: none;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ffacc2;
+    transform: scale(1.02); /* Легкое увеличение при наведении */
+}
+
+/* 3. СТИЛЬ ФОРМЫ (Авторизация, Регистрация, Заявка) */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: white;       /* Белый фон самой формы */
+    padding: 30px;
+    border-radius: 15px;     /* Красивые скругленные углы */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* Мягкая тень */
+    width: 100%;
+    max-width: 450px;        /* Ограничение ширины формы */
+    box-sizing: border-box;
+}
+
+/* Поля ввода (логин, пароль, дата и т.д.) */
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ffc1d1; /* Розовая рамка у полей */
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;           /* Убираем стандартную синюю рамку */
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #ff85a2;   /* Рамка ярче при нажатии */
+}
+
+/* 4. КНОПКИ ДЕЙСТВИЯ */
+button {
+    background-color: #e6738f; /* Твой розовый цвет кнопки (как на фото) */
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #d15d78; /* Темнеет при наведении */
+}
+
+/* 5. ТАБЛИЦЫ (Личный кабинет и Админка) */
+table {
+    width: 100%;
+    max-width: 900px;
+    border-collapse: collapse; /* Убираем двойные рамки */
+    background: white;
+    margin: 20px auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+th {
+    background-color: #ffc1d1;
+    padding: 15px;
+    color: #5d3a43;
+    font-size: 14px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #fff0f3;
+    text-align: center;
+}
+
+/* 6. СЛАЙДЕР (Пункт 3.3) */
+#slider_img {
+    border: 6px solid white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Текст под формой ("Уже зарегистрированы?") */
+p {
+    text-align: center;
+    font-size: 14px;
+}

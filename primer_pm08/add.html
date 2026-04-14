@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Формирование заявки</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Формирование заявки на обучение</h1>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+            <div>
+                <label>Пользователь:</label>
+                <input type="text" value="Иван Иванов" readonly>
+            </div>
+
+            <div>
+                <label for="course">Наименование курса:</label>
+                <select name="course" id="course" required>
+                    <option value="">-- Выберите курс --</option>
+                    <option value="1">Основы алгоритмизации и программирования</option>
+                    <option value="2">Основы веб-дизайна</option>
+                    <option value="3">Основы проектирования баз данных</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="date">Желаемая дата начала обучения:</label>
+                <input type="text" name="date" id="date" placeholder="ДД.ММ.ГГГГ" required 
+                       pattern="\d{2}\.\d{2}\.\d{4}">
+            </div>
+
+            <div>
+                <p>Способ оплаты:</p>
+                <input type="radio" id="cash" name="payment" value="cash" checked>
+                <label for="cash">наличными</label>
+                
+                <input type="radio" id="transfer" name="payment" value="transfer">
+                <label for="transfer">переводом по номеру телефона</label>
+            </div>
+
+            <button type="submit">Отправить заявку</button>
+        </form>
+    </main>
+</body>
+</html>

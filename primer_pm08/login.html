@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Авторизация</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Авторизация</h1>
+    </header>
+ 
+    <main>
+        <form id="loginForm">
+            <div>
+                <input type="text" id="username" name="username" required placeholder="Имя пользователя">
+            </div>
+ 
+            <div>
+                <input type="password" id="password" name="password" required placeholder="Пароль">
+            </div>
+ 
+            <button type="button" onclick="checkAuth()">Войти</button>
+        </form>
+ 
+        <p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+    </main>
+
+    <script>
+        function checkAuth() {
+            // Получаем то, что ввел пользователь в поля
+            var user = document.getElementById('username').value;
+            var pass = document.getElementById('password').value;
+
+            // Логика перехода:
+            // 1. Если логин Admin и пароль KorokNET (как в билете) — идем в админку
+            if (user === 'Admin' && pass === 'KorokNET') {
+                window.location.href = 'admin.html';
+            } 
+            // 2. Если поля не пустые (любой другой пользователь) — идем в личный кабинет
+            else if (user !== '' && pass !== '') {
+                window.location.href = 'lk.html';
+            } 
+            // 3. Если поля пустые — выводим предупреждение
+            else {
+                alert('Пожалуйста, введите логин и пароль');
+            }
+        }
+    </script>
+</body>
+</html>

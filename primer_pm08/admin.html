@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Панель администратора</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Панель администратора</h1>
+        <nav>
+            <a href="login.html">Выход из системы</a>
+        </nav>
+    </header>
+
+    <main>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>ФИО пользователя</th>
+                    <th>Курс</th>
+                    <th>Дата начала</th>
+                    <th>Текущий статус</th>
+                    <th>Изменить статус</th>
+                    <th>Действие</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Иванов Иван Иванович</td>
+                    <td>Основы веб-дизайна</td>
+                    <td>20.05.2026</td>
+                    <td><strong>Новая</strong></td>
+                    <td>
+                        <select name="status">
+                            <option value="1" selected>Новая</option>
+                            <option value="2">Идет обучение</option>
+                            <option value="3">Обучение завершено</option>
+                        </select>
+                    </td>
+                    <td>
+                        <button type="button">Сохранить</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Петров Петр Петрович</td>
+                    <td>Основы проектирования баз данных</td>
+                    <td>15.06.2026</td>
+                    <td><strong>Идет обучение</strong></td>
+                    <td>
+                        <select name="status">
+                            <option value="1">Новая</option>
+                            <option value="2" selected>Идет обучение</option>
+                            <option value="3">Обучение завершено</option>
+                        </select>
+                    </td>
+                    <td>
+                        <button type="button">Сохранить</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>
